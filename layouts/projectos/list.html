@@ -36,6 +36,16 @@
 
                         <div class="olyve-project-image olyve-category-image">
 
+                            {{ if eq $category.Title "Música" }}
+                                <img class="olyve-category-cover" src="/images/projectos/M%C3%BAsica.jpg" alt="Música" loading="lazy">
+                            {{ end }}
+
+                            {{ if eq $category.Title "Cinematografia" }}
+                                <img class="olyve-category-cover" src="/images/projectos/Cinematografia.jpg" alt="Cinematografia" loading="lazy">
+                            {{ end }}
+
+
+
                             <span class="olyve-category-index">
                                 {{ printf "%02d" (add $index 1) }}
                             </span>
