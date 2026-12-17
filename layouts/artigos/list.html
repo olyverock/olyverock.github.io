@@ -1,15 +1,13 @@
+﻿{{ define "main" }}
 
-{{ define "main" }}
+{{ $categories := .Sections.ByWeight }}
 
-{{ $pages := .RegularPages.ByDate.Reverse }}
+<main class="olyve-articles-page">
 
-<div class="olyve-articles-page">
-
-    <!-- CABEÇALHO EDITORIAL -->
-    <section class="olyve-articles-intro">
+    <header class="olyve-articles-intro">
 
         <p class="olyve-articles-eyebrow">
-            OLYVEROCK / PUBLICAÇÕES
+            OLYVEROCK / PUBLICAÇÕES / PORTUGAL
         </p>
 
         <h1>Artigos<span>.</span></h1>
@@ -20,144 +18,64 @@
 
         <div class="olyve-articles-intro-line"></div>
 
-    </section>
+        <p class="olyve-articles-intro-text">
+            Um espaço dedicado à palavra, à criação e à exploração de ideias através de diferentes formas de expressão.
+        </p>
 
-    <!-- PUBLICAÇÕES -->
-    {{ if gt (len $pages) 0 }}
+    </header>
 
-        {{ range $index, $article := $pages }}
+    {{ if gt (len $categories) 0 }}
 
-            <!-- ARTIGO EM DESTAQUE -->
-            {{ if eq $index 0 }}
+        <section class="olyve-articles-categories">
 
-                <article class="olyve-featured-article">
+            {{ range $index, $category := $categories }}
 
-                    <a href="{{ $article.RelPermalink }}" class="olyve-featured-link">
+                <article class="olyve-article-category-card">
 
-                        <div class="olyve-featured-image">
+                    <a href="{{ $category.RelPermalink }}">
 
-                            {{ with $article.Params.cover }}
+                        <div class="olyve-article-category-image">
 
-                                <img
-                                    src="{{ . | relURL }}"
-                                    alt="{{ $article.Title }}"
-                                    loading="eager"
-                                >
+                            <span class="olyve-article-category-index">
+                                {{ printf "%02d" (add $index 1) }}
+                            </span>
 
-                            {{ else }}
+                            <span class="olyve-article-category-name">
+                                {{ $category.Title }}
+                            </span>
 
-                                <div class="olyve-image-placeholder"></div>
+                            <span class="olyve-article-category-arrow">↗</span>
 
+                        </div>
+
+                        <div class="olyve-article-category-info">
+
+                            <h2>{{ $category.Title }}</h2>
+
+                            {{ with $category.Description }}
+                                <p>{{ . }}</p>
                             {{ end }}
 
-                            <div class="olyve-featured-overlay"></div>
-
-                            <div class="olyve-featured-content">
-
-                                <p class="olyve-article-category">
-                                    {{ $article.Params.category | default "ENSAIO" }}
-                                </p>
-
-                                <h2>{{ $article.Title }}</h2>
-
-                                {{ with $article.Description }}
-
-                                    <p class="olyve-featured-summary">
-                                        {{ . }}
-                                    </p>
-
-                                {{ end }}
-
-                                <p class="olyve-article-date">
-                                    {{ $article.Date.Format "02.01.2006" }}
-                                </p>
-
-                            </div>
+                            <span>EXPLORAR</span>
 
                         </div>
 
                     </a>
 
                 </article>
-
-            {{ else }}
-
-                <!-- ABERTURA DA GRELHA -->
-                {{ if eq $index 1 }}
-
-                    <section class="olyve-articles-grid">
-
-                {{ end }}
-
-                <!-- CARTÃO DE ARTIGO -->
-                <article class="olyve-article-card">
-
-                    <a href="{{ $article.RelPermalink }}">
-
-                        <div class="olyve-card-image">
-
-                            {{ with $article.Params.cover }}
-
-                                <img
-                                    src="{{ . | relURL }}"
-                                    alt="{{ $article.Title }}"
-                                    loading="lazy"
-                                >
-
-                            {{ else }}
-
-                                <div class="olyve-image-placeholder"></div>
-
-                            {{ end }}
-
-                        </div>
-
-                        <div class="olyve-card-content">
-
-                            <p class="olyve-article-category">
-                                {{ $article.Params.category | default "CULTURA" }}
-                            </p>
-
-                            <h2>{{ $article.Title }}</h2>
-
-                            {{ $intro := $article.Description | default $article.Summary }}
-
-                            <p class="olyve-card-summary">
-                                {{ $intro | plainify | truncate 155 }}
-                            </p>
-
-                            <p class="olyve-article-date">
-                                {{ $article.Date.Format "02.01.2006" }}
-                            </p>
-
-                        </div>
-
-                    </a>
-
-                </article>
-
-                <!-- FECHO DA GRELHA -->
-                {{ if eq $index (sub (len $pages) 1) }}
-
-                    </section>
-
-                {{ end }}
 
             {{ end }}
 
-        {{ end }}
+        </section>
 
     {{ else }}
 
-        <!-- AUSÊNCIA DE PUBLICAÇÕES -->
         <div class="olyve-articles-empty">
-
             <p>Em breve, novas publicações.</p>
-
         </div>
 
     {{ end }}
 
-</div>
+</main>
 
 {{ end }}

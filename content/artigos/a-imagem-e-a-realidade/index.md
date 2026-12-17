@@ -1,4 +1,4 @@
-
+﻿
 
 +++
 
@@ -10,8 +10,7 @@ draft = false
 
 type = "artigos"
 
-category = "Fragmentos"
-
+category = "Escrita"
 formato = "fragmento"
 
 description = "Uma reflexão sobre a imagem, a representação e os mecanismos através dos quais interpretamos a realidade."
@@ -33,6 +32,7 @@ A fotografia, o cinema, a literatura e as diferentes formas de expressão artís
 
 
 Este ensaio procura explorar a relação entre a imagem e a percepção, questionando os limites entre aquilo que existe e aquilo que julgamos ver.
+
 
 
 

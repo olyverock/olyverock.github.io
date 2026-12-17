@@ -473,3 +473,177 @@ body:has(.olyve-single) {
         font-size: 25px;
     }
 }
+
+/* ==========================================
+   OLYVEROCK — CATEGORIAS DE ARTIGOS
+   ESCRITA / FRAGMENTOS
+   ========================================== */
+
+.olyve-articles-intro-text {
+    max-width: 760px;
+    margin: 22px 0 0;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #aaa49b;
+}
+
+/* GRELHA DAS CATEGORIAS */
+
+.olyve-articles-categories {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 35px;
+    row-gap: 55px;
+}
+
+.olyve-article-category-card {
+    min-width: 0;
+}
+
+.olyve-article-category-card a {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+}
+
+/* IMAGEM ABSTRACTA */
+
+.olyve-article-category-image {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 300px;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            ellipse at 75% 30%,
+            rgba(166, 119, 77, 0.25) 0%,
+            transparent 48%
+        ),
+        radial-gradient(
+            ellipse at 20% 85%,
+            rgba(89, 73, 112, 0.24) 0%,
+            transparent 52%
+        ),
+        linear-gradient(135deg, #191613 0%, #0b0b0d 75%);
+    border: 1px solid rgba(242, 238, 231, 0.10);
+    transition: border-color 0.4s ease;
+}
+
+.olyve-article-category-card a:hover .olyve-article-category-image {
+    border-color: rgba(183, 165, 139, 0.65);
+}
+
+/* NUMERAÇÃO */
+
+.olyve-article-category-index {
+    position: absolute;
+    top: 22px;
+    left: 22px;
+    color: #b7a58b;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+/* TÍTULO CENTRAL */
+
+.olyve-article-category-name {
+    color: #f2eee7;
+    font-size: clamp(36px, 5vw, 64px);
+    font-weight: 600;
+    letter-spacing: -2px;
+    text-align: center;
+    transition: color 0.4s ease, transform 0.5s ease;
+}
+
+.olyve-article-category-card a:hover .olyve-article-category-name {
+    color: #ffffff;
+    transform: scale(1.035);
+}
+
+/* SETA */
+
+.olyve-article-category-arrow {
+    position: absolute;
+    right: 24px;
+    bottom: 20px;
+    color: #b7a58b;
+    font-size: 21px;
+    transition: transform 0.4s ease;
+}
+
+.olyve-article-category-card a:hover .olyve-article-category-arrow {
+    transform: translate(4px, -4px);
+}
+
+/* INFORMAÇÃO DOS CARTÕES */
+
+.olyve-article-category-info {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    column-gap: 20px;
+    padding: 23px 2px 0;
+}
+
+.olyve-article-category-info h2 {
+    grid-column: 1;
+    color: #f2eee7;
+    font-size: 25px;
+    font-weight: 500;
+    letter-spacing: -0.5px;
+    margin: 0 0 9px;
+    transition: color 0.3s ease;
+}
+
+.olyve-article-category-card a:hover .olyve-article-category-info h2 {
+    color: #b7a58b;
+}
+
+.olyve-article-category-info p {
+    grid-column: 1;
+    color: #aaa49b;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.olyve-article-category-info > span {
+    grid-column: 2;
+    grid-row: 1 / 3;
+    color: #b7a58b;
+    font-size: 10px;
+    letter-spacing: 2px;
+    white-space: nowrap;
+}
+
+/* ADAPTAÇÃO A TELEMÓVEIS */
+
+@media (max-width: 768px) {
+
+    .olyve-articles-intro-text {
+        font-size: 14px;
+    }
+
+    .olyve-articles-categories {
+        grid-template-columns: 1fr;
+        row-gap: 40px;
+    }
+
+    .olyve-article-category-image {
+        min-height: 230px;
+    }
+
+    .olyve-article-category-name {
+        font-size: clamp(34px, 9vw, 52px);
+    }
+
+    .olyve-article-category-info h2 {
+        font-size: 23px;
+    }
+
+}
+
