@@ -4,7 +4,7 @@ title = "Black Dog"
 
 type = "projectos"
 
-weight = 1
+weight = 2
 
 cover = { image = "/images/projectos/Black Dog.png" }
 
