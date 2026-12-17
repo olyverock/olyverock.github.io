@@ -37,7 +37,13 @@
                         <div class="olyve-article-category-image">
 
                             <span class="olyve-article-category-index">
-                                {{ printf "%02d" (add $index 1) }}
+                                {{ if eq $category.Title "Escrita" }}
+                                    03
+                                {{ else if eq $category.Title "Fragmentos" }}
+                                    04
+                                {{ else }}
+                                    {{ printf "%02d" (add $index 1) }}
+                                {{ end }}
                             </span>
 
                             <span class="olyve-article-category-name">
