@@ -1,6 +1,6 @@
 {{ define "main" }}
 
-{{ $projects := .RegularPages.ByWeight }}
+{{ $categories := .Sections.ByWeight }}
 
 <main class="olyve-projects-page">
 
@@ -18,40 +18,30 @@
 
         <div class="olyve-projects-intro-line"></div>
 
-        <p class="olyve-projects-intro-text"> Um território dedicado à criação e à exploração de diferentes linguagens artísticas.</p>
+        <p class="olyve-projects-intro-text">
+            Um território dedicado à criação e à exploração de diferentes linguagens artísticas.
+        </p>
 
     </header>
 
-    {{ if gt (len $projects) 0 }}
+    {{ if gt (len $categories) 0 }}
 
         <section class="olyve-projects-grid">
 
-            {{ range $index, $project := $projects }}
-
-                {{ $cover := $project.Params.cover.image }}
+            {{ range $index, $category := $categories }}
 
                 <article class="olyve-project-card">
 
-                    <a href="{{ $project.RelPermalink }}">
+                    <a href="{{ $category.RelPermalink }}">
 
-                        <div class="olyve-project-image">
+                        <div class="olyve-project-image olyve-category-image">
 
-                            {{ with $cover }}
-
-                                <img
-                                    src="{{ . | relURL }}"
-                                    alt="{{ $project.Title }}"
-                                    loading="lazy"
-                                >
-
-                            {{ else }}
-
-                                <div class="olyve-project-placeholder"></div>
-
-                            {{ end }}
-
-                            <span class="olyve-project-number">
+                            <span class="olyve-category-index">
                                 {{ printf "%02d" (add $index 1) }}
+                            </span>
+
+                            <span class="olyve-category-name">
+                                {{ $category.Title }}
                             </span>
 
                             <span class="olyve-project-arrow">↗</span>
@@ -61,15 +51,15 @@
                         <div class="olyve-project-card-info">
 
                             <div>
-                                <h2>{{ $project.Title }}</h2>
+                                <h2>{{ $category.Title }}</h2>
 
-                                {{ with $project.Description }}
+                                {{ with $category.Description }}
                                     <p>{{ . }}</p>
                                 {{ end }}
                             </div>
 
                             <span class="olyve-project-category">
-                                {{ $project.Params.category | default "PROJECTO" }}
+                                EXPLORAR
                             </span>
 
                         </div>

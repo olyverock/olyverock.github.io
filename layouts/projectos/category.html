@@ -1,0 +1,95 @@
+﻿{{ define "main" }}
+
+{{ $projects := where site.RegularPages "Params.category" .Params.category }}
+{{ $projects = $projects.ByWeight }}
+
+<main class="olyve-projects-page">
+
+    <header class="olyve-projects-intro">
+
+        <p class="olyve-projects-eyebrow">
+            OLYVEROCK / ARQUIVO CRIATIVO / {{ upper .Title }}
+        </p>
+
+        <h1>{{ .Title }}<span>.</span></h1>
+
+        <p class="olyve-projects-description">
+            {{ .Description }}
+        </p>
+
+        <div class="olyve-projects-intro-line"></div>
+
+        <p class="olyve-projects-intro-text">
+            {{ .Content }}
+        </p>
+
+    </header>
+
+    {{ if gt (len $projects) 0 }}
+
+        <section class="olyve-projects-grid">
+
+            {{ range $index, $project := $projects }}
+
+                {{ $cover := $project.Params.cover.image }}
+
+                <article class="olyve-project-card">
+
+                    <a href="{{ $project.RelPermalink }}">
+
+                        <div class="olyve-project-image">
+
+                            {{ with $cover }}
+                                <img src="{{ . | relURL }}" alt="{{ $project.Title }}" loading="lazy">
+                            {{ else }}
+                                <div class="olyve-project-placeholder"></div>
+                            {{ end }}
+
+                            <span class="olyve-project-number">
+                                {{ printf "%02d" (add $index 1) }}
+                            </span>
+
+                            <span class="olyve-project-arrow">↗</span>
+
+                        </div>
+
+                        <div class="olyve-project-card-info">
+
+                            <div>
+                                <h2>{{ $project.Title }}</h2>
+
+                                {{ with $project.Description }}
+                                    <p>{{ . }}</p>
+                                {{ end }}
+                            </div>
+
+                            <span class="olyve-project-category">
+                                {{ $project.Params.category | default "PROJECTO" }}
+                            </span>
+
+                        </div>
+
+                    </a>
+
+                </article>
+
+            {{ end }}
+
+        </section>
+
+    {{ else }}
+
+        <p class="olyve-projects-empty">
+            Em breve, novos projectos.
+        </p>
+
+    {{ end }}
+
+    <div class="olyve-project-single-footer">
+        <div></div>
+        <a href="{{ "/projectos/" | relURL }}">← VOLTAR A PROJECTOS</a>
+    </div>
+
+</main>
+
+{{ end }}

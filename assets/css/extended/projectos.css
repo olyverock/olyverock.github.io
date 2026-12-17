@@ -359,3 +359,65 @@
 }
 
 
+
+/* ==========================================
+   CATEGORIAS — ARQUIVO CRIATIVO
+   ========================================== */
+
+.olyve-category-image {
+    min-height: 300px;
+    aspect-ratio: 16 / 10;
+    background:
+        radial-gradient(
+            ellipse at 75% 35%,
+            rgba(125, 45, 105, 0.30) 0%,
+            transparent 48%
+        ),
+        radial-gradient(
+            ellipse at 20% 85%,
+            rgba(48, 65, 105, 0.24) 0%,
+            transparent 50%
+        ),
+        linear-gradient(135deg, #171319 0%, #0b0b0e 70%);
+    border: 1px solid rgba(240, 237, 240, 0.10);
+    transition: border-color 0.4s ease;
+}
+
+.olyve-project-card a:hover .olyve-category-image {
+    border-color: rgba(214, 91, 157, 0.65);
+}
+
+.olyve-category-index {
+    position: absolute;
+    top: 22px;
+    left: 22px;
+    color: #d65b9d;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.olyve-category-name {
+    color: #f0edf0;
+    font-size: clamp(36px, 5vw, 64px);
+    font-weight: 600;
+    letter-spacing: -2px;
+    text-align: center;
+    transition: color 0.4s ease, transform 0.5s ease;
+}
+
+.olyve-project-card a:hover .olyve-category-name {
+    color: #ffffff;
+    transform: scale(1.035);
+}
+
+@media screen and (max-width: 768px) {
+
+    .olyve-category-image {
+        min-height: 230px;
+    }
+
+    .olyve-category-name {
+        font-size: clamp(34px, 9vw, 52px);
+    }
+
+}
