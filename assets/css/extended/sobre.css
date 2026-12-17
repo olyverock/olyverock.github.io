@@ -1,0 +1,870 @@
+﻿/* =========================================================
+   OLYVEROCK — SOBRE
+   Identidade editorial independente
+   CSS consolidado e limpo
+   ========================================================= */
+
+.olyve-about {
+    --about-bg: #09090b;
+    --about-panel: #111014;
+    --about-white: #f0edf0;
+    --about-muted: #99939c;
+    --about-accent: #d65b9d;
+    --about-line: rgba(255,255,255,.15);
+
+    position: relative;
+    z-index: 1;
+
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0 35px 100px;
+
+    box-sizing: border-box;
+    color: var(--about-white);
+    background: transparent !important;
+    font-family: inherit;
+}
+
+/* =========================================================
+   FUNDO FIXO — EGOPATHIC
+   ========================================================= */
+
+.about-fixed-background {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    overflow: hidden;
+    pointer-events: none;
+    background: #080609;
+}
+
+/* Fundo desfocado */
+
+.about-fixed-background::before {
+    content: "";
+    position: absolute;
+    inset: -35px;
+
+    background-image: url("/images/sobre/egopathic-album-front-cover.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    filter: blur(24px) brightness(.38) saturate(1.25);
+    transform: scale(1.08);
+}
+
+/* Imagem original */
+
+.about-fixed-background img {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    filter: brightness(.55) contrast(1.12) saturate(1.15);
+}
+
+/* Camadas de atmosfera escura */
+
+.about-fixed-background::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(5,3,8,.48),
+            rgba(5,3,8,.16),
+            rgba(5,3,8,.48)
+        ),
+        linear-gradient(
+            0deg,
+            rgba(5,3,8,.58),
+            transparent 65%,
+            rgba(5,3,8,.30)
+        );
+}
+
+/* Conteúdo sobre o fundo */
+
+.olyve-about > *:not(.about-fixed-background) {
+    position: relative;
+    z-index: 1;
+    background: transparent;
+}
+
+/* =========================================================
+   CABEÇALHO EDITORIAL
+   ========================================================= */
+
+.olyve-about .about-masthead {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    width: calc(100% + 70px);
+    min-height: 100vh;
+    min-height: 100svh;
+
+    margin-left: -35px;
+    padding: 45px max(35px, calc((100vw - 1110px) / 2));
+
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+/* Elementos editoriais */
+
+.olyve-about .about-kicker,
+.olyve-about .about-rule,
+.olyve-about .about-section-heading,
+.olyve-about .about-closing-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+
+    color: #bcb4bd;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* Identificação superior */
+
+.olyve-about .about-kicker {
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--about-line);
+}
+
+/* Área do título */
+
+.olyve-about .about-title-area {
+    padding: 55px 0;
+}
+
+/* Texto superior */
+
+.olyve-about .about-overline {
+    display: block;
+    margin-bottom: 15px;
+
+    color: #c88613;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+/* Título principal */
+
+.olyve-about .about-title-area h1 {
+    margin: 0;
+
+    font-size: clamp(85px, 16vw, 190px);
+    font-weight: 700;
+    line-height: .85;
+    letter-spacing: -10px;
+
+    color: #cdb2ab !important;
+    text-shadow: 0 3px 22px rgba(0,0,0,.65);
+}
+
+/* Ponto final */
+
+.olyve-about .about-title-area h1 span {
+    color: #c9a15a !important;
+    font-weight: 700 !important;
+}
+
+/* Subtítulo */
+
+.olyve-about .about-title-area > p {
+    max-width: 550px;
+    margin: 28px 0 0;
+
+    color: #e2e0dc;
+    font-size: clamp(18px, 2.2vw, 25px);
+    line-height: 1.5;
+
+    text-shadow: 0 2px 12px rgba(0,0,0,.85);
+}
+
+/* Linha editorial */
+
+.olyve-about .about-rule {
+    padding: 17px 0;
+
+    border-top: 1px solid var(--about-line);
+    border-bottom: 1px solid var(--about-line);
+}
+
+/* =========================================================
+   APRESENTAÇÃO
+   ========================================================= */
+
+.olyve-about .about-introduction {
+    display: grid;
+    grid-template-columns: 190px 1fr;
+    gap: 55px;
+
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 110px 0 120px;
+
+    border-bottom: 1px solid var(--about-line);
+}
+
+/* Identificação da apresentação */
+
+.olyve-about .about-intro-label {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    padding-top: 12px;
+
+    color: #bcb4bd;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* Numeração */
+
+.olyve-about .about-number {
+    color: #c88613;
+    font-size: 35px;
+    letter-spacing: -2px;
+}
+
+/* Conteúdo principal */
+
+.olyve-about .about-intro-main {
+    min-width: 0;
+}
+
+/* Título da apresentação */
+
+.olyve-about .about-intro-main > h2 {
+    margin: 0 0 45px;
+
+    color: #f0edf0;
+    font-size: clamp(45px, 7vw, 86px);
+    font-weight: 400;
+    line-height: 1.05;
+    letter-spacing: -4px;
+
+    text-shadow: 0 2px 15px rgba(0,0,0,.65);
+}
+
+/* Destaques */
+
+.olyve-about em {
+    color: #c88613;
+    font-weight: 700;
+}
+
+/* =========================================================
+   TEXTO E CAPÍTULOS
+   ========================================================= */
+
+.olyve-about .about-intro-copy {
+    max-width: 740px;
+    counter-reset: about-chapter;
+}
+
+/* Títulos dos capítulos */
+
+.olyve-about .about-intro-copy h2 {
+    position: relative;
+
+    margin: 75px 0 24px;
+    padding-top: 30px;
+
+    counter-increment: about-chapter;
+
+    border-top: 1px solid rgba(255,255,255,.15);
+
+    color: #f0edf0;
+    font-size: clamp(29px, 3.5vw, 39px);
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: -1.2px;
+}
+
+/* Numeração dos capítulos */
+
+.olyve-about .about-intro-copy h2::before {
+    content: "0" counter(about-chapter);
+
+    display: block;
+    margin-bottom: 17px;
+
+    color: #c88613;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+/* Primeiro capítulo */
+
+.olyve-about .about-intro-copy h2:first-child {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: 0;
+}
+
+/* Identificação editorial dos quatro capítulos */
+
+.olyve-about .about-intro-copy h2:nth-of-type(1)::before {
+    content: "01 / ORIGEM";
+}
+
+.olyve-about .about-intro-copy h2:nth-of-type(2)::before {
+    content: "02 / IDENTIDADE";
+}
+
+.olyve-about .about-intro-copy h2:nth-of-type(3)::before {
+    content: "03 / PENSAMENTO";
+}
+
+.olyve-about .about-intro-copy h2:nth-of-type(4)::before {
+    content: "04 / PROJECTO";
+}
+
+/* Parágrafos */
+
+.olyve-about .about-intro-copy p {
+    max-width: 690px;
+    margin: 0 0 28px;
+
+    color: #e0dce2;
+    font-size: 19px;
+    line-height: 1.9;
+
+    text-shadow: 0 1px 5px rgba(0,0,0,.65);
+}
+
+/* Texto em destaque */
+
+.olyve-about .about-intro-copy strong {
+    color: #c88613;
+    font-weight: 700;
+}
+
+/* =========================================================
+   CAMPOS DE EXPLORAÇÃO
+   ========================================================= */
+
+.olyve-about .about-disciplines {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 100px 0 120px;
+}
+
+/* Cabeçalho da secção */
+
+.olyve-about .about-section-heading {
+    padding-bottom: 22px;
+
+    border-bottom: 1px solid var(--about-line);
+
+    color: #c88613;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* Introdução aos campos */
+
+.olyve-about .about-disciplines-intro {
+    max-width: 850px;
+    padding: 55px 0 65px;
+}
+
+.olyve-about .about-disciplines-intro p {
+    max-width: 760px;
+    margin: 0 0 25px;
+
+    color: #ded8df;
+    font-size: 17px;
+    line-height: 1.9;
+
+    text-shadow: 0 1px 5px rgba(0,0,0,.7);
+}
+
+.olyve-about .about-disciplines-intro p:last-child {
+    margin-bottom: 0;
+    color: #aaa1ac;
+}
+
+/* =========================================================
+   GRELHA DOS QUATRO CAMPOS
+   ========================================================= */
+
+.olyve-about .about-discipline-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 0;
+
+    margin-top: 15px;
+
+    border-top: 1px solid var(--about-line);
+    border-left: 1px solid var(--about-line);
+}
+
+/* Cartões individuais */
+
+.olyve-about .about-discipline {
+    position: relative;
+
+    min-width: 0;
+    min-height: 270px;
+    height: 100%;
+
+    padding: 38px 35px 42px;
+    box-sizing: border-box;
+    overflow: hidden;
+
+    background: rgba(12,10,15,.40);
+
+    border-right: 1px solid var(--about-line);
+    border-bottom: 1px solid var(--about-line);
+
+    transition:
+        background .4s ease,
+        border-color .4s ease;
+}
+
+/* Variação cromática dos cartões */
+
+.olyve-about .about-discipline:nth-child(2),
+.olyve-about .about-discipline:nth-child(3) {
+    background: rgba(17,14,20,.55);
+}
+
+/* Espaçamento dos cartões alternados */
+
+.olyve-about .about-discipline:nth-child(1),
+.olyve-about .about-discipline:nth-child(4) {
+    padding-top: 48px;
+}
+
+/* Numeração dos campos */
+
+.olyve-about .about-discipline > span {
+    display: block;
+
+    color: #c88613;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+/* =========================================================
+   IMAGENS DOS CAMPOS
+   ========================================================= */
+
+.olyve-about .about-discipline-image {
+    position: relative;
+
+    display: block;
+    width: 100%;
+    height: 300px;
+
+    margin: 25px 0 0;
+    overflow: hidden;
+}
+
+/* Imagem */
+
+.olyve-about .about-discipline-image img {
+    display: block;
+
+    width: 100%;
+    height: 220px;
+
+    margin: 0 0 20px;
+
+    object-fit: cover;
+    object-position: center;
+    aspect-ratio: 16 / 9;
+
+    transition: transform .5s ease;
+}
+
+/* Enquadramento individual — Música */
+
+.olyve-about .about-discipline:nth-child(1)
+.about-discipline-image img {
+    object-position: 90% 0%;
+}
+
+/* Enquadramento individual — Cinematografia */
+
+.olyve-about .about-discipline:nth-child(2)
+.about-discipline-image img {
+    object-position: 90% 20%;
+}
+
+/* Enquadramento individual — Escrita */
+
+.olyve-about .about-discipline:nth-child(3)
+.about-discipline-image img {
+    object-position: 10% 25%;
+}
+
+/* Enquadramento individual — Fragmento */
+
+.olyve-about .about-discipline:nth-child(4)
+.about-discipline-image img {
+    object-position: center 35%;
+}
+
+/* =========================================================
+   TÍTULOS E DESCRIÇÕES DOS CAMPOS
+   ========================================================= */
+
+.olyve-about .about-discipline h3 {
+    margin: 26px 0 18px;
+
+    color: #f0edf0;
+    font-size: clamp(32px, 4vw, 46px);
+    font-weight: 400;
+    line-height: 1.05;
+    letter-spacing: -1.8px;
+
+    transition: color .35s ease;
+}
+
+/* Descrições */
+
+.olyve-about .about-discipline p {
+    max-width: 470px;
+    margin: 0;
+
+    color: #c9c3cc;
+    font-size: 14px;
+    line-height: 1.9;
+
+    text-shadow: 0 1px 4px rgba(0,0,0,.6);
+}
+
+/* =========================================================
+   INTERACÇÃO E EFEITOS HOVER
+   ========================================================= */
+
+/* Linha inferior */
+
+.olyve-about .about-discipline::after {
+    content: "";
+
+    position: absolute;
+    left: 35px;
+    bottom: 0;
+
+    width: 0;
+    height: 2px;
+
+    background: #c88613;
+
+    transition: width .45s ease;
+}
+
+/* Fundo no hover */
+
+.olyve-about .about-discipline:hover {
+    background: rgba(28,20,29,.72);
+}
+
+/* Expansão da linha */
+
+.olyve-about .about-discipline:hover::after {
+    width: calc(100% - 70px);
+}
+
+/* Cor do título */
+
+.olyve-about .about-discipline:hover h3 {
+    color: #d7bd91;
+}
+
+/* Ampliação da imagem */
+
+.olyve-about .about-discipline:hover
+.about-discipline-image img {
+    transform: scale(1.04);
+}
+
+/* =========================================================
+   ASSINATURA FINAL
+   ========================================================= */
+
+.olyve-about .about-closing {
+    max-width: 1180px;
+    margin: 0 auto;
+
+    padding: 35px 0 25px;
+
+    border-top: 1px solid var(--about-line);
+    border-bottom: 1px solid var(--about-line);
+}
+
+/* Identificação */
+
+.olyve-about .about-closing-index {
+    color: #c88613;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+/* Conteúdo */
+
+.olyve-about .about-closing-content {
+    padding: 75px 0 85px;
+}
+
+.olyve-about .about-closing-content > span {
+    color: var(--about-muted);
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+/* Título final */
+
+.olyve-about .about-closing-content h2 {
+    margin: 25px 0;
+
+    color: #f0edf0;
+    font-size: clamp(48px, 8vw, 100px);
+    font-weight: 400;
+    line-height: 1.02;
+    letter-spacing: -4px;
+}
+
+/* Texto final */
+
+.olyve-about .about-closing-content p {
+    color: #d0cad3;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* Rodapé */
+
+.olyve-about .about-closing-footer {
+    padding-top: 20px;
+    border-top: 1px solid var(--about-line);
+}
+
+/* =========================================================
+   RESPONSIVIDADE — TABLETS E TELEMÓVEIS
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+    /* Estrutura principal */
+
+    .olyve-about {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    /* Cabeçalho */
+
+    .olyve-about .about-masthead {
+        width: calc(100% + 40px);
+        min-height: 85svh;
+
+        margin-left: -20px;
+        padding: 35px 20px;
+    }
+
+    .olyve-about .about-kicker,
+    .olyve-about .about-rule,
+    .olyve-about .about-section-heading,
+    .olyve-about .about-closing-footer {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .olyve-about .about-kicker {
+        flex-wrap: wrap;
+    }
+
+    .olyve-about .about-title-area {
+        padding: 65px 0 45px;
+    }
+
+    .olyve-about .about-title-area h1 {
+        font-size: clamp(75px, 18vw, 130px);
+        letter-spacing: -6px;
+    }
+
+    /* Apresentação */
+
+    .olyve-about .about-introduction {
+        grid-template-columns: 1fr;
+        gap: 35px;
+
+        padding: 70px 0;
+    }
+
+    .olyve-about .about-intro-main > h2 {
+        font-size: 52px;
+        letter-spacing: -3px;
+    }
+
+    /* Capítulos */
+
+    .olyve-about .about-intro-copy h2 {
+        margin-top: 60px;
+        font-size: 30px;
+    }
+
+    .olyve-about .about-intro-copy h2:first-child {
+        margin-top: 0;
+    }
+
+    .olyve-about .about-intro-copy h2::before {
+        margin-bottom: 14px;
+        font-size: 9px;
+    }
+
+    /* Campos de exploração */
+
+    .olyve-about .about-disciplines {
+        padding: 75px 0 85px;
+    }
+
+    .olyve-about .about-disciplines-intro {
+        padding: 40px 0 45px;
+    }
+
+    .olyve-about .about-disciplines-intro p {
+        font-size: 16px;
+        line-height: 1.85;
+    }
+
+/* ==================================================
+   OLYVEROCK — IMAGENS DOS CAMPOS DE EXPLORAÇÃO
+   DIMENSÕES E ALINHAMENTO UNIFORMES
+   ================================================== */
+
+.olyve-about .about-discipline-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 0;
+}
+
+.olyve-about .about-discipline {
+    min-width: 0;
+    height: 100%;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.olyve-about .about-discipline img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    object-position: center;
+    margin: 0 0 20px;
+}
+
+/* ECRÃS PEQUENOS */
+
+@media (max-width: 768px) {
+    .olyve-about .about-discipline-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .olyve-about .about-discipline img {
+        height: 210px;
+    }
+}
+
+    /* Grelha de uma coluna */
+
+    .olyve-about .about-discipline-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Cartões */
+
+    .olyve-about .about-discipline {
+        min-height: auto;
+        padding: 32px 25px 38px;
+    }
+
+    .olyve-about .about-discipline:nth-child(1),
+    .olyve-about .about-discipline:nth-child(4) {
+        padding-top: 32px;
+    }
+
+    /* Imagens */
+
+    .olyve-about .about-discipline-image {
+        height: 240px;
+    }
+
+    .olyve-about .about-discipline-image img {
+        height: 210px;
+    }
+
+    /* Títulos */
+
+    .olyve-about .about-discipline h3 {
+        margin-top: 24px;
+        font-size: 36px;
+    }
+
+    /* Linha inferior */
+
+    .olyve-about .about-discipline::after {
+        left: 25px;
+    }
+
+    .olyve-about .about-discipline:hover::after {
+        width: calc(100% - 50px);
+    }
+
+    /* Encerramento */
+
+    .olyve-about .about-closing-content {
+        padding: 60px 0;
+    }
+
+    .olyve-about .about-closing-content h2 {
+        font-size: 53px;
+    }
+}
+
+/* =========================================================
+   TELEMÓVEIS PEQUENOS
+   ========================================================= */
+
+@media (max-width: 420px) {
+
+    .olyve-about .about-kicker span:last-child {
+        display: none;
+    }
+
+    .olyve-about .about-title-area h1 {
+        font-size: 75px;
+    }
+
+    .olyve-about .about-section-heading span:last-child {
+        display: none;
+    }
+}

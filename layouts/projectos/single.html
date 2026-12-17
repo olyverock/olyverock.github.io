@@ -1,0 +1,57 @@
+
+{{ define "main" }}
+
+{{ $cover := .Params.cover.image }}
+
+<main class="olyve-project-single">
+
+    <header class="olyve-project-single-header">
+
+        <p class="olyve-project-single-eyebrow">
+            OLYVEROCK / PROJECTOS
+        </p>
+
+        <h1>{{ .Title }}<span>.</span></h1>
+
+        {{ with .Description }}
+            <p class="olyve-project-single-description">
+                {{ . }}
+            </p>
+        {{ end }}
+
+        <div class="olyve-project-single-line"></div>
+
+    </header>
+
+    {{ with $cover }}
+
+        <figure class="olyve-project-single-cover">
+
+            <img
+                src="{{ . | relURL }}"
+                alt="{{ $.Title }}"
+            >
+
+        </figure>
+
+    {{ end }}
+
+    <article class="olyve-project-single-content">
+
+        {{ .Content }}
+
+    </article>
+
+    <footer class="olyve-project-single-footer">
+
+        <div></div>
+
+        <a href="{{ "projectos/" | relLangURL }}">
+            ← Voltar aos projectos
+        </a>
+
+    </footer>
+
+</main>
+
+{{ end }}

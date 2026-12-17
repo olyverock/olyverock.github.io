@@ -1,0 +1,54 @@
+
+{{ define "main" }}
+
+{{ $format := .Params.formato | default "cultural" }}
+
+<article class="olyve-single olyve-format-{{ $format }}">
+
+    <header class="olyve-single-header">
+
+        <p class="olyve-single-category">
+            {{ .Params.category | default "CULTURA" }}
+        </p>
+
+        <h1>{{ .Title }}</h1>
+
+        {{ with .Description }}
+            <p class="olyve-single-description">{{ . }}</p>
+        {{ end }}
+
+        <div class="olyve-single-meta">
+            <time datetime="{{ .Date.Format "2006-01-02" }}">
+                {{ .Date.Format "02.01.2006" }}
+            </time>
+
+            <span>OLYVEROCK</span>
+        </div>
+
+    </header>
+
+    {{ with .Params.cover }}
+        <figure class="olyve-single-cover">
+            <img src="{{ . | relURL }}" alt="{{ $.Title }}">
+        </figure>
+    {{ end }}
+
+    <div class="olyve-single-body">
+
+        {{ .Content }}
+
+    </div>
+
+    <footer class="olyve-single-footer">
+
+        <div class="olyve-single-footer-line"></div>
+
+        <a href="/artigos/" class="olyve-back-link">
+            ← Voltar aos artigos
+        </a>
+
+    </footer>
+
+</article>
+
+{{ end }}

@@ -1,0 +1,99 @@
+
+{{ define "main" }}
+<main class="olyve-about">
+
+    <!-- CABEÇALHO CINEMATOGRÁFICO -->
+    <section class="about-masthead">
+
+        <div class="about-hero-background" aria-hidden="true">
+            <img
+                src="/images/identidade/sobre-fundo-01.png"
+                alt=""
+            >
+        </div>
+
+        <div class="about-kicker">
+            <span>OLYVEROCK</span>
+            <span>IDENTIDADE / 001</span>
+            <span>PORTUGAL</span>
+        </div>
+
+        <div class="about-title-area">
+            <span class="about-overline">UM UNIVERSO INDEPENDENTE</span>
+            <h1>SOBRE<span>.</span></h1>
+            <p>{{ .Description }}</p>
+        </div>
+
+        <div class="about-rule">
+            <span>MÚSICA · CINEMATOGRAFIA · FRAGMENTOS</span>
+            <span>01 — 05</span>
+        </div>
+    </section>
+
+    <!-- APRESENTAÇÃO -->
+    <section class="about-introduction">
+        <div class="about-intro-label">
+            <span class="about-number">01</span>
+            <span>O PROJECTO</span>
+        </div>
+
+        <div class="about-intro-main">
+            <h2>Um espaço<br>de <em>expressão.</em></h2>
+            <div class="about-intro-copy">
+                {{ .Content }}
+            </div>
+        </div>
+    </section>
+
+    <!-- ÁREAS CRIATIVAS -->
+    <section class="about-disciplines">
+        <div class="about-section-heading">
+            <span>02 / CAMPOS DE EXPLORAÇÃO</span>
+            <span>LINGUAGENS CRIATIVAS</span>
+        </div>
+
+        <div class="about-discipline-grid">
+            <article class="about-discipline">
+                <span>01</span>
+                <h3>Música</h3>
+                <p>Som, composição e experimentação.</p>
+            </article>
+
+            <article class="about-discipline">
+                <span>02</span>
+                <h3>Cinematografia</h3>
+                <p>Imagem, narrativa e linguagem visual.</p>
+            </article>
+
+            <article class="about-discipline">
+                <span>03</span>
+                <h3>Escrita</h3>
+                <p>Palavra, reflexão e expressão.</p>
+            </article>
+
+            <article class="about-discipline">
+                <span>04</span>
+                <h3>Fragmento</h3>
+                <p>Ideias, cultura e questionamento.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- ENCERRAMENTO -->
+    <section class="about-closing">
+        <div class="about-closing-index">03 / IDENTIDADE</div>
+
+        <div class="about-closing-content">
+            <span>OLYVEROCK — O REGRESSO</span>
+            <h2>A Efervescência<br>da <em>Mente.</em></h2>
+            <p>Um universo em permanente construção.</p>
+        </div>
+
+        <div class="about-closing-footer">
+            <span>ARTE E EXPRESSÃO INDEPENDENTE</span>
+            <span>FIM DA APRESENTAÇÃO</span>
+        </div>
+    </section>
+
+</main>
+{{ end }}

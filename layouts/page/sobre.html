@@ -1,0 +1,212 @@
+{{ define "main" }}
+
+<main class="olyve-about">
+
+    <!-- FUNDO FIXO EGOPATHIC -->
+    <div class="about-fixed-background" aria-hidden="true">
+        <img
+            src="/images/sobre/egopathic-album-front-cover.png"
+            alt=""
+        >
+    </div>
+
+
+    <!-- CABEÇALHO EDITORIAL -->
+    <section class="about-masthead">
+
+        <div class="about-kicker">
+            <span>OLYVEROCK</span>
+            <span>IDENTIDADE / 001</span>
+            <span>PORTUGAL</span>
+        </div>
+
+        <div class="about-title-area">
+
+            <span class="about-overline">
+                UM UNIVERSO INDEPENDENTE
+            </span>
+
+            <h1>
+                SOBRE<span>.</span>
+            </h1>
+
+            <p>
+                {{ .Description }}
+            </p>
+
+        </div>
+
+        <div class="about-rule">
+            <span>MÚSICA · CINEMATOGRAFIA · FRAGMENTOS</span>
+            <span>01 — 05</span>
+        </div>
+
+    </section>
+
+
+    <!-- APRESENTAÇÃO E IDENTIDADE -->
+    <section class="about-introduction">
+
+        <div class="about-intro-label">
+            <span class="about-number">01</span>
+            <span>O PROJECTO</span>
+        </div>
+
+        <div class="about-intro-main">
+
+            <h2>
+                Um espaço<br>
+                de <em>expressão.</em>
+            </h2>
+
+            <div class="about-intro-copy">
+                {{ .Content }}
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CAMPOS DE EXPLORAÇÃO -->
+    <section class="about-disciplines">
+
+        <div class="about-section-heading">
+            <span>02 / CAMPOS DE EXPLORAÇÃO</span>
+            <span>TERRITÓRIOS DE INVESTIGAÇÃO</span>
+        </div>
+
+
+        <!-- INTRODUÇÃO AOS CAMPOS -->
+        <div class="about-disciplines-intro">
+
+            <p>
+                A Efervescência da Mente desenvolve-se na intersecção entre diferentes
+                territórios do pensamento, da investigação e da criação artística.
+                Através do diálogo entre disciplinas, procura explorar questões
+                relacionadas com a consciência, a identidade, a percepção e as
+                transformações da experiência humana.
+            </p>
+
+        </div>
+
+
+        <!-- GRELHA DOS QUATRO CAMPOS -->
+    
+<div class="about-discipline-grid">
+
+    <!-- 01 MÚSICA -->
+    <article class="about-discipline">
+        <span>01</span>
+        <h3>Música</h3>
+
+        <div class="about-discipline-image">
+            <img src="/images/sobre/M%C3%BAsica.jpg"
+                 alt="Música"
+                 loading="lazy">
+        </div>
+
+        <p>
+            Composição, produção musical e experimentação sonora.
+            Indagação da dimensão expressiva do som, das suas
+            relações com a imagem e da capacidade de criar
+            atmosferas, emoções e experiências sensoriais.
+        </p>
+    </article>
+
+    <!-- 02 CINEMATOGRAFIA -->
+    <article class="about-discipline">
+        <span>02</span>
+        <h3>Cinematografia</h3>
+
+        <div class="about-discipline-image">
+            <img src="/images/sobre/Cinematografia.PNG"
+                 alt="Cinematografia"
+                 loading="lazy">
+        </div>
+
+        <p>
+            Investigação das possibilidades expressivas da
+            linguagem cinematográfica. Narrativa, montagem,
+            composição visual e construção de universos
+            audiovisuais, explorando as relações entre imagem,
+            tempo, espaço e percepção.
+        </p>
+    </article>
+
+    <!-- 03 ESCRITA -->
+    <article class="about-discipline">
+        <span>03</span>
+        <h3>Escrita</h3>
+
+        <div class="about-discipline-image">
+            <img src="/images/sobre/Escrita.png"
+                 alt="Escrita"
+                 loading="lazy">
+        </div>
+
+        <p>
+            Análise filosófica da consciência, da identidade
+            e da percepção. Reflexão sobre a experiência humana,
+            a construção da realidade, a memória e as relações
+            entre mente, corpo e mundo.
+        </p>
+    </article>
+
+    <!-- 04 FRAGMENTO -->
+    <article class="about-discipline">
+        <span>04</span>
+        <h3>Fragmento</h3>
+
+        <div class="about-discipline-image">
+            <img src="/images/sobre/Fragmento.png"
+                 alt="Fragmento"
+                 loading="lazy">
+        </div>
+
+        <p>
+            Exploração das transformações científicas e
+            tecnológicas que desafiam a compreensão do humano.
+            Inteligência artificial, biotecnologia, neurociência
+            e as relações emergentes entre consciência,
+            matéria e sistemas artificiais.
+        </p>
+    </article>
+
+</div>
+
+    </section>
+
+
+    <!-- ENCERRAMENTO -->
+    <section class="about-closing">
+
+        <div class="about-closing-index">
+            03 / IDENTIDADE
+        </div>
+
+        <div class="about-closing-content">
+
+            <span>OLYVEROCK — O REGRESSO</span>
+
+            <h2>
+                A Efervescência<br>
+                da <em>Mente.</em>
+            </h2>
+
+            <p>
+                Um universo em permanente construção.
+            </p>
+
+        </div>
+
+        <div class="about-closing-footer">
+            <span>OLYVEROCK</span>
+            <span>A EFERVESCÊNCIA DA MENTE</span>
+        </div>
+
+    </section>
+
+</main>
+
+{{ end }}

@@ -1,0 +1,352 @@
+
+/* ==========================================
+   OLYVEROCK — CONFIGURAÇÃO GLOBAL
+   ========================================== */
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #080808 !important;
+}
+
+/* ==========================================
+   CABEÇALHO — CONFIGURAÇÃO GERAL
+   ========================================== */
+
+header.header {
+    position: relative;
+    width: 100%;
+    z-index: 20;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+header.header nav.header-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: none !important;
+    margin: 0;
+    padding: 25px 4%;
+    box-sizing: border-box;
+    background: transparent !important;
+}
+
+header.header .logo,
+header.header .logo a,
+header.header #menu a {
+    color: #f2eee7 !important;
+}
+
+header.header #menu {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+header.header #menu a {
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 0.3px;
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+}
+
+header.header #menu a:hover {
+    opacity: 0.65;
+}
+
+/* ==========================================
+   HOMEPAGE — HERO EM ECRÃ INTEIRO
+   ========================================== */
+
+body:has(.olyve-hero) {
+    overflow-x: hidden;
+}
+
+body:has(.olyve-hero) header.header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: transparent !important;
+}
+
+body:has(.olyve-hero) .main {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.olyve-hero {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    min-height: 750px;
+    margin-left: calc(50% - 50vw);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    background: #080808;
+}
+
+.olyve-hero-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 45%;
+    z-index: 0;
+}
+
+.olyve-hero-overlay {
+    position: relative;
+    z-index: 2;
+    width: 600px;
+    max-width: 85%;
+    margin-left: 7%;
+    padding: 30px 0;
+    color: #f2eee7;
+}
+
+.olyve-eyebrow {
+    font-size: 15px;
+    letter-spacing: 3px;
+    margin-bottom: 24px;
+    color: #f2eee7;
+}
+
+.olyve-hero-overlay h1 {
+    max-width: none;
+    width: max-content;
+    white-space: nowrap;
+    font-size: clamp(32px, 4.5vw, 72px);
+    line-height: 1.08;
+    font-weight: 700;
+    margin-bottom: 24px;
+    color: #f2eee7;
+}
+
+.olyve-subtitle {
+    font-size: clamp(18px, 2vw, 25px);
+    line-height: 1.4;
+    max-width: 460px;
+    color: #f2eee7;
+}
+
+/* ==========================================
+   PÁGINAS INTERIORES
+   ========================================== */
+
+body:not(:has(.olyve-hero)) .main {
+    width: 100%;
+    max-width: none !important;
+    margin: 0;
+    padding: 0;
+}
+
+body:not(:has(.olyve-hero)) .page-header,
+body:not(:has(.olyve-hero)) .post-header,
+body:not(:has(.olyve-hero)) .post-content,
+body.list:not(:has(.olyve-hero)) .post-entry {
+    width: 88%;
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+}
+
+body:not(:has(.olyve-hero)) .page-header,
+body:not(:has(.olyve-hero)) .post-header {
+    margin-top: 55px;
+    margin-bottom: 35px;
+}
+
+body:not(:has(.olyve-hero)) .post-content p {
+    margin-top: 0;
+    margin-bottom: 1.5em;
+    line-height: 1.8;
+}
+
+body:not(:has(.olyve-hero)) .post-content h1,
+body:not(:has(.olyve-hero)) .post-content h2,
+body:not(:has(.olyve-hero)) .post-content h3 {
+    margin-top: 1.8em;
+    margin-bottom: 0.8em;
+}
+
+/* ==========================================
+   RODAPÉ
+   ========================================== */
+
+.footer {
+    width: 100%;
+    max-width: none !important;
+    background: #080808 !important;
+    color: #aaa;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* ==========================================
+   ADAPTAÇÃO A TELEMÓVEIS
+   ========================================== */
+
+@media (max-width: 768px) {
+
+    .olyve-hero {
+        height: 80vh;
+        min-height: 550px;
+    }
+
+    .olyve-hero-image {
+        object-position: center center;
+    }
+
+    .olyve-hero-overlay {
+        margin-left: 6%;
+        max-width: 88%;
+        padding: 20px 0;
+    }
+
+    .olyve-hero-overlay h1 {
+        font-size: clamp(28px, 7vw, 42px);
+        white-space: normal;
+        width: auto;
+    }
+
+    .olyve-subtitle {
+        font-size: 19px;
+    }
+
+    header.header nav.header-nav {
+        padding: 20px 5%;
+    }
+
+    header.header #menu {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    header.header #menu a {
+        font-size: 13px;
+    }
+
+    body:not(:has(.olyve-hero)) .page-header,
+    body:not(:has(.olyve-hero)) .post-header,
+    body:not(:has(.olyve-hero)) .post-content,
+    body.list:not(:has(.olyve-hero)) .post-entry {
+        width: 90%;
+        max-width: none;
+    }
+}
+
+/* ==========================================
+   OLYVEROCK — CORREÇÃO DA BARRA NA HOMEPAGE
+   ========================================== */
+
+body:has(.olyve-hero) {
+    background: #080808 !important;
+    overflow-x: hidden;
+}
+
+/* Cabeçalho sobreposto ao hero */
+body:has(.olyve-hero) header.header {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    height: 60px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+    z-index: 100 !important;
+}
+
+/* Navegação sem fundo nem altura adicional */
+body:has(.olyve-hero) header.header nav.header-nav {
+    width: 100% !important;
+    max-width: none !important;
+    height: 60px !important;
+    min-height: 0 !important;
+    line-height: 60px !important;
+    margin: 0 !important;
+    padding: 0 4% !important;
+    box-sizing: border-box;
+    background: transparent !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+}
+
+/* Eliminar o espaço superior do PaperMod */
+body:has(.olyve-hero) main.main {
+    position: relative;
+    width: 100% !important;
+    max-width: none !important;
+    min-height: 100vh !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+}
+
+/* Hero começa no topo do ecrã */
+body:has(.olyve-hero) .olyve-hero {
+    width: 100vw !important;
+    height: 100vh !important;
+    min-height: 100vh !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-sizing: border-box;
+}
+
+
+/* ==========================================
+   OLYVEROCK — HIERARQUIA TIPOGRÁFICA GLOBAL
+   Recuperação da identidade cromática
+   ========================================== */
+
+/* Títulos principais e títulos de páginas */
+body:not(:has(.olyve-hero)) .page-title,
+body:not(:has(.olyve-hero)) .post-title,
+body:not(:has(.olyve-hero)) .page-header h1,
+body:not(:has(.olyve-hero)) .post-header h1 {
+    color: #f0edf0 !important;
+}
+
+/* Subtítulos e títulos secundários */
+body:not(:has(.olyve-hero)) .post-content h1,
+body:not(:has(.olyve-hero)) .post-content h2,
+body:not(:has(.olyve-hero)) .post-content h3 {
+    color: #f0edf0 !important;
+}
+
+/* Texto corrente */
+body:not(:has(.olyve-hero)) .post-content p {
+    color: #bdb8c0;
+}
+
+/* Ligações */
+body:not(:has(.olyve-hero)) .post-content a {
+    color: #d65b9d;
+}
+
+/* Manter os títulos da homepage */
+.olyve-hero-overlay h1,
+.olyve-hero-overlay .olyve-subtitle,
+.olyve-hero-overlay .olyve-eyebrow {
+    color: #f2eee7;
+}

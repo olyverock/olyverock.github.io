@@ -1,0 +1,52 @@
+﻿baseURL = 'http://localhost:1313/'
+locale = 'pt-PT'
+defaultContentLanguage = 'pt-pt'
+title = 'OlyveRock'
+theme = 'PaperMod'
+
+mainSections = ["artigos"]
+
+[params]
+defaultTheme = "dark"
+
+[params.homeInfoParams]
+Title = "A Efervescência da Mente"
+Content = "O Regresso"
+
+[menu]
+
+  [[menu.main]]
+    identifier = "inicio"
+    name = "Início"
+    url = "/"
+    weight = 1
+
+  [[menu.main]]
+    identifier = "sobre"
+    name = "Sobre"
+    url = "/sobre/"
+    weight = 2
+
+  [[menu.main]]
+    identifier = "projectos"
+    name = "Projectos"
+    url = "/projectos/"
+    weight = 3
+
+  [[menu.main]]
+    identifier = "artigos"
+    name = "Artigos"
+    url = "/artigos/"
+    weight = 4
+
+  [[menu.main]]
+    identifier = "archives"
+    name = "Arquivo"
+    url = "/archives/"
+    weight = 5
+
+  [[menu.main]]
+    identifier = "contacto"
+    name = "Contacto"
+    url = "/contacto/"
+    weight = 6

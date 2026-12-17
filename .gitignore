@@ -1,0 +1,12 @@
+﻿# Hugo - ficheiros gerados
+/public/
+/resources/
+.hugo_build.lock
+
+# Cópias de segurança e diagnósticos
+/_arquivo-seguranca/
+/_diagnostico/
+
+# Ficheiros temporários do sistema
+Thumbs.db
+.DS_Store

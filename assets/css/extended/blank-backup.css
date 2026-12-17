@@ -1,0 +1,485 @@
+
+/* ==========================================
+   OLYVEROCK — FUNDO GLOBAL
+   ========================================== */
+
+html,
+body {
+    background: #080808 !important;
+    margin: 0;
+}
+
+
+/* ==========================================
+   CABEÇALHO — TRANSPARENTE SOBRE A IMAGEM
+   ========================================== */
+
+.header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 20;
+
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.header .nav {
+    width: 100%;
+    max-width: none !important;
+    margin: 0;
+    padding-left: 4%;
+    padding-right: 4%;
+    box-sizing: border-box;
+
+    background: transparent !important;
+}
+
+/* Mantém o logótipo visível */
+
+.header a,
+.header .logo,
+.header .logo a {
+    color: #f2eee7;
+}
+
+
+/* ==========================================
+   HERO — IMAGEM EM ECRÃ INTEIRO
+   ========================================== */
+
+.olyve-hero {
+    position: relative;
+
+    width: 100vw;
+    max-width: none;
+
+    height: 100vh;
+    min-height: 750px;
+
+    margin-left: calc(50% - 50vw);
+
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+
+    background: #080808;
+}
+
+.olyve-hero-image {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center 45%;
+
+    z-index: 0;
+}
+
+.olyve-hero-overlay {
+    position: relative;
+    z-index: 2;
+
+    width: 600px;
+    max-width: 85%;
+
+    margin-left: 7%;
+    padding: 30px 0;
+
+    color: #f2eee7;
+}
+
+.olyve-eyebrow {
+    font-size: 15px;
+    letter-spacing: 3px;
+    margin-bottom: 24px;
+    color: #f2eee7;
+}
+
+.olyve-hero-overlay h1 {
+    max-width: 600px;
+
+    font-size: clamp(42px, 5vw, 72px);
+    line-height: 1.08;
+    font-weight: 700;
+
+    margin-bottom: 24px;
+    color: #f2eee7;
+}
+
+.olyve-subtitle {
+    font-size: clamp(18px, 2vw, 25px);
+    line-height: 1.4;
+
+    max-width: 460px;
+    color: #f2eee7;
+}
+
+
+/* ==========================================
+   RODAPÉ — LARGURA TOTAL
+   ========================================== */
+
+.footer {
+    width: 100%;
+    max-width: none !important;
+
+    margin: 0;
+    padding: 24px 4%;
+
+    box-sizing: border-box;
+
+    background: #080808 !important;
+    color: #aaa;
+
+    border: none !important;
+    box-shadow: none !important;
+}
+
+
+/* ==========================================
+   ADAPTAÇÃO A TELEMÓVEIS
+   ========================================== */
+
+@media (max-width: 768px) {
+
+    .olyve-hero {
+        width: 100vw;
+        height: 80vh;
+        min-height: 550px;
+    }
+
+    .olyve-hero-image {
+        object-position: center center;
+    }
+
+    .olyve-hero-overlay {
+        margin-left: 6%;
+        max-width: 88%;
+        padding: 20px 0;
+    }
+
+    .olyve-hero-overlay h1 {
+        font-size: 42px;
+    }
+
+    .olyve-subtitle {
+        font-size: 19px;
+    }
+}
+
+/* ==========================================
+   OLYVEROCK — REMOVER CABEÇALHO E RODAPÉ
+   ========================================== */
+
+/* Remover o logótipo e cabeçalho */
+.header {
+    display: none !important;
+}
+
+/* Remover o rodapé */
+.footer {
+    display: none !important;
+}
+
+/* ==========================================
+   OLYVEROCK — IMAGEM SEM MARGENS
+   ========================================== */
+
+/* Eliminar espaçamentos globais */
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #080808 !important;
+}
+
+/* Eliminar limitações do conteúdo PaperMod */
+.main {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Eliminar cabeçalho e rodapé */
+.header,
+.footer {
+    display: none !important;
+}
+
+/* Imagem em ecrã inteiro */
+.olyve-hero {
+    position: relative;
+
+    width: 100vw !important;
+    height: 100vh !important;
+    min-height: 100vh !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+/* Imagem ocupa toda a área */
+.olyve-hero-image {
+    position: absolute;
+    inset: 0;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    object-fit: cover;
+    object-position: center 45%;
+}
+
+/* TÍTULO PRINCIPAL — UMA ÚNICA LINHA */
+
+.olyve-hero-overlay h1 {
+    max-width: none;
+    width: max-content;
+    white-space: nowrap;
+
+    font-size: clamp(32px, 4.5vw, 72px);
+    line-height: 1.08;
+    font-weight: 700;
+
+    margin-bottom: 24px;
+    color: #f2eee7;
+}
+
+/* ==========================================
+   OLYVEROCK — NAVEGAÇÃO PRINCIPAL
+   ========================================== */
+
+/* Cabeçalho transparente sobre a imagem */
+
+.header {
+    display: block !important;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    z-index: 20;
+
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* Organização do logótipo e menu */
+
+.header .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    width: 100%;
+    max-width: none !important;
+
+    margin: 0;
+    padding: 25px 4%;
+
+    box-sizing: border-box;
+    background: transparent !important;
+}
+
+/* Logótipo */
+
+.header .logo,
+.header .logo a {
+    color: #f2eee7 !important;
+    font-size: 30px;
+}
+
+/* Links de navegação */
+
+.header #menu {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+    margin: 0;
+    padding: 0;
+}
+
+.header #menu a {
+    color: #f2eee7 !important;
+
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 0.3px;
+
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+}
+
+/* Efeito ao passar o rato */
+
+.header #menu a:hover {
+    opacity: 0.65;
+}
+
+/* Adaptação a telemóveis */
+
+@media (max-width: 768px) {
+
+    .header .nav {
+        padding: 20px 5%;
+    }
+
+    .header #menu {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .header #menu a {
+        font-size: 13px;
+    }
+}
+/* ==========================================
+   OLYVEROCK — LARGURA DOS TEXTOS INTERIORES
+   ========================================== */
+
+/* Espaçamento lateral dos textos */
+body:not(.home) .post-content,
+body:not(.home) .post-header {
+    width: 88%;
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+}
+
+/* Espaçamento entre parágrafos */
+body:not(.home) .post-content p {
+    margin-top: 0;
+    margin-bottom: 1.5em;
+    line-height: 1.8;
+}
+
+/* Títulos */
+body:not(.home) .post-content h1,
+body:not(.home) .post-content h2,
+body:not(.home) .post-content h3 {
+    margin-top: 1.8em;
+    margin-bottom: 0.8em;
+}
+
+/* Telemóveis */
+@media (max-width: 768px) {
+    body:not(.home) .post-content,
+    body:not(.home) .post-header {
+        width: 90%;
+        max-width: none;
+    }
+}
+/* ==========================================
+   OLYVEROCK — AJUSTES DAS PÁGINAS INTERIORES
+   ========================================== */
+
+/* Cabeçalho normal nas páginas interiores */
+body:not(.home) .header {
+    position: relative !important;
+    top: auto;
+    left: auto;
+}
+
+/* Título das páginas interiores */
+body:not(.home) .page-header,
+body:not(.home) .post-header {
+    width: 88%;
+    max-width: 850px;
+    margin: 55px auto 35px !important;
+    box-sizing: border-box;
+}
+
+/* Listagem de artigos */
+body:not(.home) .post-entry {
+    width: 88%;
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+}
+
+/* Telemóveis */
+@media (max-width: 768px) {
+    body:not(.home) .page-header,
+    body:not(.home) .post-header,
+    body:not(.home) .post-entry {
+        width: 90%;
+    }
+}
+
+/* ==========================================
+   OLYVEROCK — CABEÇALHO TRANSPARENTE
+   ========================================== */
+
+/* Páginas interiores */
+body:not(.home) .header,
+body:not(.home) .header .nav,
+body:not(.home) .header .nav > div {
+    background-color: transparent !important;
+    background-image: none !important;
+    box-shadow: none !important;
+    border: none !important;
+}
+
+/* Evitar fundos nos elementos da navegação */
+body:not(.home) .header .logo,
+body:not(.home) .header #menu {
+    background: transparent !important;
+}
+
+/* Garantir que o cabeçalho não cria uma faixa */
+body:not(.home) .header {
+    position: relative !important;
+    width: 100%;
+}
+
+
+/* ==========================================
+   OLYVEROCK — CORREÇÃO DEFINITIVA DA NAVEGAÇÃO
+   ========================================== */
+
+body:not(.home) header.header,
+body:not(.home) header.header nav.header-nav {
+    background: transparent !important;
+    background-color: transparent !important;
+    background-image: none !important;
+    box-shadow: none !important;
+    border: 0 !important;
+}
+
+/* Elementos internos */
+body:not(.home) header.header .logo,
+body:not(.home) header.header #menu,
+body:not(.home) header.header .logo-switches {
+    background: transparent !important;
+}
+
+/* Preservar a posição do cabeçalho */
+body:not(.home) header.header {
+    position: relative !important;
+    width: 100%;
+    z-index: 20;
+}
+
+/* Links visíveis */
+body:not(.home) header.header a {
+    color: #f2eee7 !important;
+}
+

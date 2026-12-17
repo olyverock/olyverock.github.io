@@ -1,0 +1,356 @@
+
+/* ==========================================
+   OLYVEROCK — PROJECTOS
+   Identidade editorial independente
+   ========================================== */
+
+
+/* BASE */
+
+.olyve-projects-page,
+.olyve-project-single {
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 65px 35px 110px;
+    color: #f0edf0;
+}
+
+
+/* INTRODUÇÃO */
+
+.olyve-projects-intro {
+    margin-bottom: 65px;
+}
+
+.olyve-projects-eyebrow,
+.olyve-project-single-eyebrow {
+    margin: 0 0 28px;
+    color: #d65b9d;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.olyve-projects-intro h1 {
+    margin: 0;
+    color: #f0edf0;
+    font-size: clamp(65px, 10vw, 115px);
+    font-weight: 700;
+    letter-spacing: -7px;
+    line-height: 0.95;
+}
+
+.olyve-projects-intro h1 span,
+.olyve-project-single-header h1 span {
+    color: #d65b9d;
+}
+
+.olyve-projects-description {
+    margin: 24px 0 30px;
+    color: #aaa5ad;
+    font-size: 17px;
+    letter-spacing: 0.3px;
+}
+
+.olyve-projects-intro-line,
+.olyve-project-single-line {
+    width: 100%;
+    height: 1px;
+    background: rgba(240, 237, 240, 0.22);
+}
+
+.olyve-projects-intro-text {
+    max-width: 540px;
+    margin-top: 24px;
+    color: #c1bbc3;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* GRELHA */
+
+.olyve-projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 65px 35px;
+}
+
+
+/* CARTÕES */
+
+.olyve-project-card {
+    min-width: 0;
+}
+
+.olyve-project-card a {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+}
+
+.olyve-project-image {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    background: #101013;
+}
+
+.olyve-project-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.7s ease;
+}
+
+.olyve-project-card a:hover .olyve-project-image img {
+    transform: scale(1.035);
+}
+
+
+/* NUMERAÇÃO E INDICADOR */
+
+.olyve-project-number {
+    position: absolute;
+    top: 17px;
+    left: 18px;
+    color: #f0edf0;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-shadow: 0 1px 5px #000;
+}
+
+.olyve-project-arrow {
+    position: absolute;
+    right: 18px;
+    bottom: 17px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+    border: 1px solid rgba(255,255,255,0.5);
+    border-radius: 50%;
+    color: #fff;
+    font-size: 17px;
+    transition: background 0.3s ease;
+}
+
+.olyve-project-card a:hover .olyve-project-arrow {
+    background: #d65b9d;
+    border-color: #d65b9d;
+}
+
+
+/* INFORMAÇÃO DOS PROJECTOS */
+
+.olyve-project-card-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    padding-top: 20px;
+}
+
+.olyve-project-card-info h2 {
+    margin: 0;
+    color: #f0edf0;
+    font-size: 25px;
+    font-weight: 600;
+    letter-spacing: -0.7px;
+    transition: color 0.3s ease;
+}
+
+.olyve-project-card a:hover h2 {
+    color: #d65b9d;
+}
+
+.olyve-project-card-info p {
+    margin: 8px 0 0;
+    color: #aaa5ad;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.olyve-project-category {
+    flex-shrink: 0;
+    padding-top: 7px;
+    color: #d65b9d;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+
+/* IMAGEM AUSENTE */
+
+.olyve-project-placeholder {
+    width: 100%;
+    height: 100%;
+    background:
+        radial-gradient(
+            circle at center,
+            #29202b 0%,
+            #101013 70%
+        );
+}
+
+
+/* ESTADO VAZIO */
+
+.olyve-projects-empty {
+    padding: 70px 0;
+    color: #aaa5ad;
+}
+
+
+/* ==========================================
+   PÁGINA INDIVIDUAL
+   ========================================== */
+
+.olyve-project-single {
+    max-width: 1100px;
+}
+
+.olyve-project-single-header {
+    margin-bottom: 40px;
+}
+
+.olyve-project-single-header h1 {
+    margin: 0;
+    color: #f0edf0;
+    font-size: clamp(48px, 8vw, 90px);
+    font-weight: 700;
+    letter-spacing: -5px;
+    line-height: 1.05;
+}
+
+.olyve-project-single-description {
+    max-width: 650px;
+    margin: 22px 0 30px;
+    color: #bcb6bf;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+/* CAPA INDIVIDUAL */
+
+.olyve-project-single-cover {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 45px 0 60px;
+    padding: 0;
+    background: #101013;
+}
+
+.olyve-project-single-cover img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 850px;
+    object-fit: contain;
+}
+
+
+/* CONTEÚDO */
+
+.olyve-project-single-content {
+    max-width: 760px;
+    margin: 0 auto;
+    color: #d0cad2;
+    font-size: 16px;
+    line-height: 2;
+}
+
+.olyve-project-single-content h2,
+.olyve-project-single-content h3 {
+    margin-top: 45px;
+    color: #f0edf0;
+    font-weight: 600;
+}
+
+.olyve-project-single-content p {
+    margin-bottom: 25px;
+}
+
+
+/* RODAPÉ */
+
+.olyve-project-single-footer {
+    margin-top: 75px;
+}
+
+.olyve-project-single-footer div {
+    height: 1px;
+    background: rgba(240, 237, 240, 0.22);
+    margin-bottom: 25px;
+}
+
+.olyve-project-single-footer a {
+    color: #d65b9d;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-decoration: none;
+}
+
+.olyve-project-single-footer a:hover {
+    color: #f0edf0;
+}
+
+
+/* ==========================================
+   RESPONSIVIDADE
+   ========================================== */
+
+@media screen and (max-width: 768px) {
+
+    .olyve-projects-page,
+    .olyve-project-single {
+        padding: 45px 22px 75px;
+    }
+
+    .olyve-projects-intro h1 {
+        font-size: clamp(58px, 13vw, 85px);
+        letter-spacing: -4px;
+    }
+
+    .olyve-projects-grid {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .olyve-project-card-info h2 {
+        font-size: 22px;
+    }
+
+    .olyve-project-single-header h1 {
+        font-size: clamp(45px, 11vw, 70px);
+        letter-spacing: -3px;
+    }
+
+    .olyve-project-single-cover {
+        margin: 30px 0 40px;
+    }
+
+}
+
+@media screen and (max-width: 420px) {
+
+    .olyve-project-card-info {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .olyve-project-category {
+        padding-top: 3px;
+    }
+
+}
