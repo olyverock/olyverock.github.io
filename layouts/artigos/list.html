@@ -1,4 +1,4 @@
-﻿{{ define "main" }}
+{{ define "main" }}
 
 {{ $categories := .Sections.ByWeight }}
 
@@ -32,9 +32,18 @@
 
                 <article class="olyve-article-category-card">
 
+                    {{ $image := "" }}
+                    {{ if eq $category.Title "Fragmentos" }}
+                        {{ $image = "/images/artigos/Sísifo.PNG" }}
+                    {{ else if eq $category.Title "Escrita" }}
+                        {{ $image = "/images/artigos/escrita.jpg" }}
+                    {{ end }}
+
                     <a href="{{ $category.RelPermalink }}">
 
                         <div class="olyve-article-category-image">
+
+                            <img src="{{ $image | relURL }}" alt="{{ $category.Title }}" loading="lazy">
 
                             <span class="olyve-article-category-index">
                                 {{ if eq $category.Title "Escrita" }}

@@ -647,3 +647,50 @@ body:has(.olyve-single) {
 
 }
 
+
+
+/* IMAGENS NAS CATEGORIAS DE ARTIGOS */
+
+.olyve-article-category-image {
+    isolation: isolate;
+}
+
+.olyve-article-category-image img {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.8s ease;
+}
+
+.olyve-article-category-image::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(
+        0deg,
+        rgba(0, 0, 0, 0.72) 0%,
+        rgba(0, 0, 0, 0.25) 55%,
+        rgba(0, 0, 0, 0.30) 100%
+    );
+    pointer-events: none;
+}
+
+.olyve-article-category-index,
+.olyve-article-category-name,
+.olyve-article-category-arrow {
+    z-index: 2;
+}
+
+.olyve-article-category-name {
+    position: relative;
+}
+
+.olyve-article-category-card a:hover .olyve-article-category-image img {
+    transform: scale(1.035);
+}
