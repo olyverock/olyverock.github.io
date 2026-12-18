@@ -1,6 +1,6 @@
 {{ define "main" }}
 
-{{ $categories := .Sections.ByWeight }}
+{{ $categories := .Sections.ByWeight.Reverse }}
 
 <main class="olyve-projects-page">
 
