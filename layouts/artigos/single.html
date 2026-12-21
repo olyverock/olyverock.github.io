@@ -27,7 +27,7 @@
 
     </header>
 
-    {{ with .Params.cover }}
+    {{ with .Params.cover.image }}
         <figure class="olyve-single-cover">
             <img src="{{ . | relURL }}" alt="{{ $.Title }}">
         </figure>

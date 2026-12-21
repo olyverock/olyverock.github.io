@@ -1,4 +1,4 @@
-﻿{{ define "main" }}
+{{ define "main" }}
 
 {{ $articles := where site.RegularPages "Params.category" .Params.category }}
 {{ $articles = $articles.ByDate.Reverse }}
@@ -37,7 +37,7 @@
 
                         <div class="olyve-featured-image">
 
-                            {{ with $article.Params.cover }}
+                            {{ with $article.Params.cover.image }}
                                 <img
                                     src="{{ . | relURL }}"
                                     alt="{{ $article.Title }}"
@@ -85,7 +85,7 @@
 
                         <div class="olyve-card-image">
 
-                            {{ with $article.Params.cover }}
+                            {{ with $article.Params.cover.image }}
                                 <img
                                     src="{{ . | relURL }}"
                                     alt="{{ $article.Title }}"
