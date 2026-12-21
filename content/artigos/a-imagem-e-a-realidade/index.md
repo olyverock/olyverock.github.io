@@ -18,7 +18,7 @@ description = "Será o resultado de uma Europa com a sua ideologia decadente con
 
 [cover]
 
-image = "/images/artigos/HDH-NDL.jpg"
+image = "/images/artigos/WhiteHAL.png"
 
 +++
 
