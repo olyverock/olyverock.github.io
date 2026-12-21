@@ -754,3 +754,10 @@ body:has(.olyve-single) {
         background-position: center top;
     }
 }
+
+/* Capa de Um Regresso Definitivo: largura até às extremidades do cartão */
+article.post-entry:has(a.entry-link[href*="/artigos/um-regresso-definitivo/"]) > .entry-cover {
+    margin-left: calc(-1 * var(--gap));
+    margin-right: calc(-1 * var(--gap));
+    width: calc(100% + 2 * var(--gap));
+}
