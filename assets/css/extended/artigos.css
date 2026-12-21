@@ -694,3 +694,63 @@ body:has(.olyve-single) {
 .olyve-article-category-card a:hover .olyve-article-category-image img {
     transform: scale(1.035);
 }
+
+/* ==========================================
+   CAPA INTEGRADA NO CABEÇALHO DO ARTIGO
+   IMAGEM COMPLETA — SEM CORTES
+   ========================================== */
+
+.olyve-single-header {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+
+    width: 100%;
+    max-width: none;
+
+    aspect-ratio: 1672 / 941;
+    min-height: 0;
+
+    box-sizing: border-box;
+    padding: 65px clamp(30px, 6vw, 75px);
+    margin: 0 auto 65px;
+
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #080808;
+}
+
+.olyve-single-header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+
+    background: linear-gradient(
+        0deg,
+        rgba(0, 0, 0, 0.94) 0%,
+        rgba(0, 0, 0, 0.68) 45%,
+        rgba(0, 0, 0, 0.25) 100%
+    );
+}
+
+.olyve-single-header > * {
+    position: relative;
+    z-index: 1;
+}
+
+@media (max-width: 768px) {
+    .olyve-single-header {
+        aspect-ratio: auto;
+        min-height: 480px;
+        padding: 35px 25px;
+        margin-bottom: 45px;
+        background-size: contain;
+        background-position: center top;
+    }
+}
