@@ -5,10 +5,8 @@
 
 <article class="olyve-single olyve-format-{{ $format }}">
 
-<header class="olyve-single-header"
-    {{ with .Params.cover.image }}
-        style="background-image: url('{{ . | relURL }}');"
-    {{ end }}>
+    <header class="olyve-single-header">
+
         <p class="olyve-single-category">
             {{ .Params.category | default "CULTURA" }}
         </p>
@@ -29,7 +27,13 @@
 
     </header>
 
-     <div class="olyve-single-body">
+    {{ with .Params.cover.image }}
+        <figure class="olyve-single-cover">
+            <img src="{{ . | relURL }}" alt="{{ $.Title }}">
+        </figure>
+    {{ end }}
+
+    <div class="olyve-single-body">
 
         {{ .Content }}
 
@@ -40,7 +44,7 @@
         <div class="olyve-single-footer-line"></div>
 
         <a href="/artigos/" class="olyve-back-link">
-            &#8592; Voltar aos artigos
+            ← Voltar aos artigos
         </a>
 
     </footer>
@@ -48,4 +52,3 @@
 </article>
 
 {{ end }}
-
