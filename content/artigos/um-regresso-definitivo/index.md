@@ -7,6 +7,7 @@ date = 2026-12-10
 draft = false
 
 type = "artigos"
+aliases = ["/artigos/a-imagem-e-a-realidade/"]
 
 category = "Escrita"
 
