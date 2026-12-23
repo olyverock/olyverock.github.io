@@ -34,3 +34,5 @@ Em comparação, faço minhas as palavras de Agostinho da Silva, através da afi
 Há dignidade nos ladrões. Foi por isso que, no Evangelho segundo São Lucas, Jesus Cristo levou um deles para o céu.
 
 To Clint, «Vaya con Dios»! …
+
+{{< youtube-responsive id="ubVc2MQwMkg" >}}
