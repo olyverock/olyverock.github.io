@@ -5,12 +5,11 @@ draft = false
 type = "artigos"
 category = "Escrita"
 formato = "fragmento"
+description = "São quatro horas e meia da manhã enquanto escrevo este texto. Eram mais ou menos três horas e meia da manhã quando assisti à notícia, tendo sido a BBC News a minha primeira publicação consultada."
 
 [cover]
 image = "/images/artigos/ecstasy-por-ouro.webp"
 +++
-
-São quatro horas e meia da manhã enquanto escrevo este texto. Eram mais ou menos três horas e meia da manhã quando assisti à notícia, tendo sido a BBC News a minha primeira publicação consultada.
 
 Tinha acordado por volta das três horas com uma ligeira sensação de estranheza e proximidade, ligando-me simplesmente às redes sociais para que o sono regressasse.
 
